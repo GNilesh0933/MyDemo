@@ -1,0 +1,13 @@
+{
+  "name": "demo-ecommerce-app",
+  "version": "1.0.0",
+  "description": "A demo e-commerce web app with Playwright tests.",
+  "main": "app.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:ci": "playwright test --reporter=dot"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.43.0"
+  }
+}
